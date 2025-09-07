@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  	<meta charset="UTF-8">
+  	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  	<title>ineedhelponmytest.com</title>
+  	<link rel="icon" type="image/png" href="https://atlas-content-cdn.pixelsquid.com/assets_v2/309/3099879802165794400/previews/G03-200x200.jpg">
+ 	<style>
+  		@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap');
+  	</style>
+  	<style>
+    	body {
+    		margin: 0;
+  		font-family: "Doto", sans-serif;
+  		font-optical-sizing: auto;
+  		font-weight: 700;
+  		font-style: normal;
+    		"ROND" 0;
+		height: 100vh;
+    		color: black;
+		display: flex;
+  		justify-content: center;
+  		align-items: center;
+		overflow: hidden;
+    	}
+	</style>
+</head>
+<body>
+<h1 id="typing-text"></h1>
+<script>
+    	const textElement = document.getElementById('typing-text');
+    	const fullText = "welcome to this random webpage";
+    	let charIndex = 0;
+
+    	function typeCharacter() {
+        	if (charIndex < fullText.length) {
+            	textElement.textContent += fullText.charAt(charIndex);
+            	charIndex++;
+            	setTimeout(typeCharacter, 100);
+        	}
+		if (charIndex == fullText.length) {
+            	textElement.textContent += fullText.charAt(charIndex);
+            	charIndex--;
+            	setTimeout(typeCharacter, 0);
+        	}
+    	}
+   	window.onload = typeCharacter;
+</script>
+</body>
+</html>
